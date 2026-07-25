@@ -1,0 +1,52 @@
+{
+  "centros": [
+    {
+      "id": 1,
+      "nombre": "Centro San José",
+      "ciudad": "San José",
+      "colaDespacho": [1]
+    },
+    {
+      "id": 2,
+      "nombre": "Centro Heredia",
+      "ciudad": "Heredia",
+      "colaDespacho": []
+    },
+    {
+      "id": 3,
+      "nombre": "Centro Cartago",
+      "ciudad": "Cartago",
+      "colaDespacho": []
+    }
+  ],
+  "transportistas": [
+    {
+      "id": 1,
+      "nombre": "Carlos Ramírez",
+      "entregasExitosas": 0
+    },
+    {
+      "id": 2,
+      "nombre": "Andrea Vargas",
+      "entregasExitosas": 0
+    },
+    {
+      "id": 3,
+      "nombre": "Miguel Hernández",
+      "entregasExitosas": 0
+    }
+  ],
+  "paquetes": [
+    {
+      "id": 1,
+      "descripcion": "pq1",
+      "peso": 100.0,
+      "idOrigen": 1,
+      "idDestino": 2,
+      "estado": "REGISTRADO",
+      "idTransportista": null
+    }
+  ],
+  "entregas": [
+  ]
+}
